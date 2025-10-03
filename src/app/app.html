@@ -1,0 +1,91 @@
+<div class="min-h-screen flex items-center justify-center bg-gray-50 p-4 sm:p-6 lg:p-8">
+  <div class="w-full max-w-[997px] flex flex-col items-end gap-8 rounded-xl bg-white shadow-card p-6">
+    <div class="w-full flex flex-col items-start gap-5">
+      <div class="w-full flex flex-col sm:flex-row justify-between items-start gap-4">
+        <div class="flex flex-col items-start gap-2">
+          <h1 class="text-[28px] font-bold leading-[38px] text-black">
+            Batch Status Report
+          </h1>
+          <p class="text-lg leading-5 text-gray-600">
+            Report details and batch identity verification results
+          </p>
+        </div>
+        <button class="p-1 hover:bg-gray-100 rounded-lg transition-colors" aria-label="Close">
+          <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M18 6L6 18M6 6L18 18" stroke="#535862" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="w-full p-6 rounded-xl bg-white shadow-inner-card">
+        <div class="w-full p-4 flex flex-col gap-10 rounded-2xl border border-[#D4D4D4] bg-white">
+          <img 
+            src="https://api.builder.io/api/v1/image/assets/TEMP/7312a7aa618fce3ebe0c20b861ea249c143d39f4?width=600" 
+            alt="EasyDebit - Powered by Bitventure" 
+            class="w-full max-w-[300px] h-auto"
+          />
+
+          <div class="w-full p-6 rounded-xl bg-white shadow-inner-card">
+            <div class="flex flex-col gap-4">
+              <div class="flex flex-col gap-6">
+                <div class="flex flex-col">
+                  <h2 class="text-xl font-bold leading-7 text-gray-900">
+                    Batch Status Details
+                  </h2>
+                  <p class="text-base leading-6 text-text-blue">
+                    Details regarding batch status
+                  </p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-20">
+                  <div class="flex flex-col sm:flex-row gap-6 sm:gap-11">
+                    <div class="flex flex-col gap-6 min-w-[140px]">
+                      <div class="text-lg leading-5 text-gray-900">Batch Name</div>
+                      <div class="text-lg leading-5 text-gray-900">ID No. Count</div>
+                      <div class="text-lg leading-5 text-gray-900">Exported ID No. Count</div>
+                    </div>
+                    <div class="flex flex-col gap-6">
+                      <div class="text-lg leading-5 text-gray-900">Itumeleng Mila</div>
+                      <div class="text-lg leading-5 text-gray-900">51</div>
+                      <div class="text-lg leading-5 text-gray-900">0</div>
+                    </div>
+                  </div>
+
+                  <div class="flex flex-col sm:flex-row gap-6 sm:gap-11">
+                    <div class="flex flex-col gap-6 min-w-[140px]">
+                      <div class="text-lg leading-5 text-gray-900">Status</div>
+                      <div class="text-lg leading-5 text-gray-900">Verified ID No. Count</div>
+                    </div>
+                    <div class="flex flex-col gap-6">
+                      <div class="inline-flex items-start">
+                        <div class="flex px-[10px] py-0.5 justify-center items-center rounded-2xl bg-success-50">
+                          <span class="text-sm font-medium leading-5 text-success-700">Processed</span>
+                        </div>
+                      </div>
+                      <div class="text-lg leading-5 text-gray-900">51</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-2">
+            <p class="text-sm leading-5 text-gray-600 text-center">
+              © Copyright. Powered by Bitventure a registered Credit Bureau, Authorised FSP, Third Party Payments Processor & Systems Operator and ISO/IEC 27001:2022 certified
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="flex flex-col sm:flex-row items-stretch sm:items-start gap-3 w-full sm:w-auto">
+      <button class="w-full sm:w-32 flex justify-center items-center gap-2 px-5 py-3 rounded-lg border border-gray-300 bg-white shadow-button hover:bg-gray-50 transition-colors">
+        <span class="text-base font-bold leading-6 text-gray-700">Cancel</span>
+      </button>
+      <button class="w-full sm:w-[118px] flex justify-center items-center gap-2 px-[18px] py-[10px] rounded-[5px] border border-primary-blue bg-primary-blue shadow-button hover:bg-blue-700 transition-colors">
+        <span class="text-base font-bold leading-6 text-white">Export</span>
+      </button>
+    </div>
+  </div>
+</div>
